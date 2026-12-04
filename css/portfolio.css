@@ -99,11 +99,10 @@ p { margin: 0 0 1.2rem; }
 .research-list p { margin: .3rem 0 0; font-size: .8rem; color: var(--muted); }
 .research-list > a > span:last-child { margin-left: auto; color: var(--teal); }
 .education { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; }
-.education > div > p:not(.eyebrow) { margin: 1.2rem 0; max-width: 24rem; color: var(--muted); }
-.degrees > div { padding: 1.4rem 0; border-top: 1px solid var(--line); }
-.degrees > div > span { font-size: .72rem; color: var(--teal); }
-.degrees h3 { font-size: 1.4rem; margin-top: .5rem; }
-.degrees p { font-size: .8rem; color: var(--muted); margin: .5rem 0 0; }
+.degrees { margin: .6rem 0 1.5rem; color: var(--muted); font-size: 1.3rem; }
+.research-affiliations { display: flex; flex-direction: column; align-items: flex-start; }
+.research-affiliations img { width: 13rem; }
+.research-affiliations > a:last-child { margin-top: 1.2rem; font-size: .9rem; }
 .site-footer { background: #163b3a; color: var(--paper); padding-block: 3.5rem 1.5rem; }
 .site-footer a { color: var(--paper); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
