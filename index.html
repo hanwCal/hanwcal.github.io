@@ -11,62 +11,72 @@
     <meta property="og:url" content="https://hanwcal.github.io/">
     <meta property="og:image" content="https://hanwcal.github.io/img/han-wang.jpg">
     <link rel="canonical" href="https://hanwcal.github.io/">
+    <link rel="icon" type="image/svg+xml" href="img/zen-small.svg">
     <link rel="stylesheet" href="css/portfolio.css">
+    <script src="js/zen.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
-            <a class="brand" href="index.html" aria-label="Han Wang home">Han Wang<span class="brand-dot" aria-hidden="true">.</span></a>
+            <a class="brand" href="index.html" aria-label="Han Wang home">Han Wang<span aria-hidden="true">.</span></a>
             <nav class="site-nav" aria-label="Main navigation">
                 <a href="#projects">Projects</a>
                 <a href="#research">Research</a>
-                <a href="attachments/Resume___Han_Wang_2025.pdf">Résumé <span aria-hidden="true">↗</span></a>
+                <a href="attachments/Resume___Han_Wang_2025.pdf">Résumé</a>
             </nav>
         </div>
     </header>
     <main id="main">
-        <section class="hero shell" aria-labelledby="intro-title">
-            <div class="hero-copy">
-                <p class="eyebrow">Founder · Scientist · Builder</p>
-                <h1 id="intro-title">I’m Han.<br>CTO &amp; <span class="keep-together">Co-founder</span><br>of <a href="https://yumihealth.ai/">Yumi.</a></h1>
-                <p class="hero-intro">I build AI that works with clinicians, grounded in the patient record and connected to the work of care.</p>
-                <p class="hero-detail">At Yumi Health, I co-founded an AI-native platform for skilled nursing and lead its technical development. My work as Chief AI Scientist at Layr brings the same focus to clinical intelligence and MDS agents.</p>
-                <div class="actions">
-                    <a class="button" href="post/yumi.html">Building Yumi <span aria-hidden="true">→</span></a>
-                    <a class="text-link" href="https://www.linkedin.com/in/hanwcal/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        <section class="hero field-surface" aria-labelledby="intro-title">
+            <canvas class="dot-field" aria-hidden="true"></canvas>
+            <div class="shell hero-inner">
+                <div class="hero-copy">
+                    <h1 id="intro-title">I’m Han Wang.<br>CTO &amp; <span class="keep-together">Co-founder</span><br>of <a href="https://yumihealth.ai/">Yumi Health.</a></h1>
+                    <p class="hero-intro">I lead engineering at Yumi, where we’re building an electronic health record for skilled nursing. Our AI helps clinicians find evidence in the chart and draft notes.</p>
+                    <p class="hero-detail">My work as <a href="post/layr.html">Chief AI Scientist at Layr</a> focuses on retrieval and evaluation for Minimum Data Set (MDS) agents.</p>
+                    <div class="actions">
+                        <a class="button" href="post/yumi.html">Building Yumi</a>
+                        <a class="text-link" href="https://www.linkedin.com/in/hanwcal/">Connect on LinkedIn</a>
+                    </div>
+                </div>
+                <div class="portrait">
+                    <img class="portrait-photo" src="img/han-wang.jpg" alt="Han Wang in a UC Berkeley sweatshirt" width="795" height="1200" fetchpriority="high">
+                    <picture class="portrait-accent" aria-hidden="true">
+                        <source media="(max-width: 860px)" srcset="img/zen-stone.svg">
+                        <img src="img/zen-stone-large.svg" width="90" height="120" alt="">
+                    </picture>
                 </div>
             </div>
-            <figure class="portrait">
-                <img src="img/han-wang.jpg" alt="Han Wang wearing a UC Berkeley sweatshirt" width="3964" height="5983" fetchpriority="high">
-                <figcaption><span>Han Wang</span><span>Healthcare AI · UC Berkeley</span></figcaption>
-            </figure>
         </section>
-        <div class="focus-strip">
-            <div class="shell"><span>Clinical AI agents</span><span>Home-built retrieval</span><span>Human–AI interaction</span><span>Multi-agent systems</span></div>
-        </div>
         <section class="section shell" id="projects" aria-labelledby="projects-title">
             <div class="section-heading">
-                <div><p class="eyebrow">Building in healthcare</p><h2 id="projects-title">From clinical records<br>to useful intelligence.</h2></div>
-                    <p>My goal is to advance the state of the art in MDS agents. The engineering starts with the evidence a clinician needs to make a decision.</p>
+                <div><p class="eyebrow">Building in healthcare</p><h2 id="projects-title">Clinical AI projects</h2></div>
+                <p>My goal is to advance the state of the art in MDS agents. At Yumi and Layr, I built retrieval systems that show clinicians which records support each answer.</p>
             </div>
             <article class="featured-project">
                 <div class="project-copy">
                     <p class="eyebrow">01 / Yumi Health</p>
-                    <h3><a href="post/yumi.html">Co-founding Yumi.<br>Building around care.</a></h3>
+                    <h3><a href="post/yumi.html">Co-founding Yumi Health</a></h3>
                     <p class="role">CTO &amp; Co-founder</p>
-                    <p>From building with clinicians on site to shaping the platform and founding engineering team. An AI-native record, a clinical copilot, and MDS work connected in one place.</p>
+                    <p>I helped recruit our founding team and worked alongside nurses at our first pilot. We brought the clinical copilot and MDS assessments into the same patient record.</p>
                     <p>Our home-built retrieval pipeline connects assessment questions to chart records, relevant dates, and evidence a clinician can inspect.</p>
-                    <a class="text-link" href="post/yumi.html">Read the Yumi story <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="post/yumi.html">Read the Yumi story</a>
                 </div>
                 <div class="project-visual yumi-visual">
-                    <div class="visual-topline"><span class="status-dot" aria-hidden="true"></span> Yumi / Connected clinical context</div>
-                    <div class="record-sources"><span>Notes</span><span>Orders</span><span>Assessments</span><span>Results</span></div>
-                    <div class="connector" aria-hidden="true"></div>
-                    <div class="retrieval-node"><span class="eyebrow">Home-built retrieval</span><strong>The right record.<br>The right clinical context.</strong><span>Question relevance · Observation period · Source links</span></div>
-                    <div class="connector" aria-hidden="true"></div>
-                    <div class="review-node"><span aria-hidden="true">↳</span><div><strong>Evidence for review</strong><span>Answer + explanation + supporting record</span></div><span class="review-label">Clinician</span></div>
-                    <p class="visual-caption">A conceptual view of the retrieval workflow</p>
+                    <div class="example-header">
+                        <canvas class="dot-field header-dots" aria-hidden="true"></canvas>
+                        <span class="example-title"><img src="img/zen-stone.svg" alt="" width="30" height="40">Chart review example</span>
+                    </div>
+                    <div class="chart-example">
+                        <h4>Was oxygen given during the assessment period?</h4>
+                        <p>A treatment record shows that oxygen was given. The order provides context for the treatment.</p>
+                        <dl>
+                            <div><dt>Evidence</dt><dd>Administration record within the observation period</dd></div>
+                            <div><dt>Reference</dt><dd>Order for oxygen therapy</dd></div>
+                        </dl>
+                        <a class="text-link" href="post/yumi.html#evidence">How the agent uses these records</a>
+                    </div>
                 </div>
             </article>
             <article class="featured-project layr-project">
@@ -74,12 +84,15 @@
                     <p class="eyebrow">02 / Layr</p>
                     <h3><a href="post/layr.html">An MDS agent that<br>shows its work.</a></h3>
                     <p class="role">Chief AI Scientist</p>
-                    <p>Building the retrieval and reasoning systems behind clinical assessment recommendations, with a path from each suggested answer back to its chart evidence.</p>
+                    <p>I built retrieval and evaluation tools that let us trace an assessment recommendation back to the chart and see why the agent suggested it.</p>
                     <p>A home-built pipeline combines question-specific search, BM25 relevance, source weighting, and assessment date windows to assemble focused clinical context.</p>
-                    <a class="text-link" href="post/layr.html">Explore the Layr pipeline <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="post/layr.html">Explore the Layr pipeline</a>
                 </div>
                 <div class="project-visual layr-visual">
-                    <div class="visual-topline">Layr / Inside the MDS agent</div>
+                    <div class="example-header">
+                        <canvas class="dot-field header-dots" aria-hidden="true"></canvas>
+                        <span class="example-title">Inside the MDS agent</span>
+                    </div>
                     <ol class="retrieval-stages">
                         <li><span>01</span><div><strong>Find relevant records</strong><p>Question-specific search and clinical terms</p></div></li>
                         <li><span>02</span><div><strong>Rank the candidates</strong><p>BM25, source weighting, and recency</p></div></li>
@@ -93,19 +106,19 @@
         <section class="research-section" id="research" aria-labelledby="research-title">
             <div class="shell section">
                 <div class="section-heading">
-                    <div><p class="eyebrow">Research &amp; experiments</p><h2 id="research-title">Intelligence in the world.</h2></div>
+                    <div><p class="eyebrow">Research &amp; experiments</p><h2 id="research-title">Research at Berkeley</h2></div>
                     <p>My research at Berkeley spans autonomous driving, generative models, human–AI interaction, and multi-agent reinforcement learning.</p>
                 </div>
                 <div class="research-grid">
-                    <a class="research-card" href="post/circles.html"><img src="img/research-circles.jpg" width="480" height="270" loading="lazy" alt="CIRCLES field-test vehicle fleet"><div><span class="eyebrow">Autonomous driving</span><h3>CIRCLES</h3><p>Bringing a speed planner to a field test with 100 automated vehicles.</p><span class="text-link">View project →</span></div></a>
-                    <a class="research-card" href="post/pora.html"><img src="img/research-pora.jpg" width="480" height="270" loading="lazy" alt="Generative prediction of future traffic occupancy"><div><span class="eyebrow">Generative modeling</span><h3>PORA</h3><p>Predicting vehicle motion and collision risk through generated future occupancy.</p><span class="text-link">View project →</span></div></a>
-                    <a class="research-card" href="post/gromit.html"><img src="img/research-gromit.jpg" width="480" height="270" loading="lazy" alt="Gromit diagram of runtime behavior generation"><div><span class="eyebrow">Human–AI interaction</span><h3>Gromit</h3><p>Generating interactive behavior at runtime. UIST 2024 Best Paper.</p><span class="text-link">View project →</span></div></a>
+                    <a class="research-card" href="post/circles.html"><img src="img/research-circles.jpg" width="480" height="270" loading="lazy" alt="CIRCLES field-test vehicle fleet"><div><span class="eyebrow">Autonomous driving</span><h3>CIRCLES</h3><p>Bringing a speed planner to a field test with 100 automated vehicles.</p><span class="text-link">View project</span></div></a>
+                    <a class="research-card" href="post/pora.html"><img src="img/research-pora.jpg" width="480" height="270" loading="lazy" alt="Generative prediction of future traffic occupancy"><div><span class="eyebrow">Generative modeling</span><h3>PORA</h3><p>Predicting vehicle motion and collision risk through generated future occupancy.</p><span class="text-link">View project</span></div></a>
+                    <a class="research-card" href="post/gromit.html"><img src="img/research-gromit.jpg" width="480" height="270" loading="lazy" alt="Gromit diagram of runtime behavior generation"><div><span class="eyebrow">Human–AI interaction</span><h3>Gromit</h3><p>Generating interactive behavior at runtime. UIST 2024 Best Paper.</p><span class="text-link">View project</span></div></a>
                 </div>
                 <div class="research-list">
-                    <a href="post/ecc24.html"><span>01</span><div><h3>Learning to control traffic</h3><p>Adaptive speed control with PDE/ODE traffic dynamics</p></div><span aria-hidden="true">↗</span></a>
-                    <a href="post/blos.html"><span>02</span><div><h3>BLOS</h3><p>A virtual reality bike simulator for California streets</p></div><span aria-hidden="true">↗</span></a>
-                    <a href="post/ar-assist.html"><span>03</span><div><h3>AR perception assistance</h3><p>Foundation models, amodal tracking, and augmented reality</p></div><span aria-hidden="true">↗</span></a>
-                    <a href="post/webauto.html"><span>04</span><div><h3>Vision-based browser automation</h3><p>Generative AI for everyday browser workflows</p></div><span aria-hidden="true">↗</span></a>
+                    <a href="post/ecc24.html"><span>01</span><div><h3>Learning to control traffic</h3><p>Adaptive speed control with PDE/ODE traffic dynamics</p></div></a>
+                    <a href="post/blos.html"><span>02</span><div><h3>BLOS</h3><p>A virtual reality bike simulator for California streets</p></div></a>
+                    <a href="post/ar-assist.html"><span>03</span><div><h3>AR perception assistance</h3><p>Foundation models, amodal tracking, and augmented reality</p></div></a>
+                    <a href="post/webauto.html"><span>04</span><div><h3>Vision-based browser automation</h3><p>Generative AI for everyday browser workflows</p></div></a>
                 </div>
             </div>
         </section>
@@ -114,24 +127,23 @@
                 <p class="eyebrow">Academic foundation</p>
                 <h2 id="education-title">UC Berkeley.</h2>
                 <p class="degrees">Ph.D., MS, MEng</p>
-                <a class="text-link" href="attachments/Resume___Han_Wang_2025.pdf">Full résumé <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="attachments/Resume___Han_Wang_2025.pdf">Full résumé</a>
             </div>
             <div class="research-affiliations">
                 <p class="eyebrow">Research with</p>
                 <a class="text-link" href="https://bair.berkeley.edu/">
                     <img src="img/bair-logo.png" alt="Berkeley Artificial Intelligence Research (BAIR)" width="1050" height="561" loading="lazy">
-                    <span aria-hidden="true">↗</span>
                 </a>
-                <a href="https://deepdrive.berkeley.edu/">Berkeley DeepDrive <span aria-hidden="true">↗</span></a>
+                <a href="https://deepdrive.berkeley.edu/">Berkeley DeepDrive</a>
             </div>
         </section>
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
-            <div><p class="eyebrow">Keep in touch</p><h2>Let’s build something useful.</h2><a class="contact-link" href="mailto:hanw@berkeley.edu">hanw@berkeley.edu <span aria-hidden="true">↗</span></a></div>
-            <nav aria-label="Social links"><a href="https://www.linkedin.com/in/hanwcal/">LinkedIn ↗</a><a href="https://github.com/hanwCal">GitHub ↗</a><a href="https://scholar.google.com/citations?hl=en&amp;user=MyYz0tgAAAAJ">Google Scholar ↗</a><a href="https://huggingface.co/hanwcal">Hugging Face ↗</a><a href="https://www.instagram.com/han_ucb/">Photography ↗</a></nav>
+            <div><p class="eyebrow">Keep in touch</p><h2>Let’s build something useful.</h2><a class="contact-link" href="mailto:hanw@berkeley.edu">hanw@berkeley.edu</a></div>
+            <nav aria-label="Social links"><a href="https://www.linkedin.com/in/hanwcal/">LinkedIn</a><a href="https://github.com/hanwCal">GitHub</a><a href="https://scholar.google.com/citations?hl=en&amp;user=MyYz0tgAAAAJ">Google Scholar</a><a href="https://huggingface.co/hanwcal">Hugging Face</a><a href="https://www.instagram.com/han_ucb/">Photography</a></nav>
         </div>
-        <div class="shell footer-bottom"><span>Han Wang</span><span>CTO &amp; Co-founder of Yumi Health</span><a href="#main">Back to top ↑</a></div>
+        <div class="shell footer-bottom"><span>Han Wang</span><span>CTO &amp; Co-founder of Yumi Health</span><a href="#main">Back to top</a></div>
     </footer>
 </body>
 </html>

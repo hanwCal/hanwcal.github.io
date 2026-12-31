@@ -6,12 +6,13 @@
     <meta name="description" content="How Han Wang helped build and evaluate Layr’s Minimum Data Set agent, from home-built chart retrieval to source-linked recommendations.">
     <title>Layr’s MDS agent shows its work | Han Wang</title>
     <link rel="stylesheet" href="../css/portfolio.css">
+    <script src="../js/zen.js" defer></script>
 </head>
 <body class="project-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
-            <a class="brand" href="../index.html">Han Wang</a>
+            <a class="brand" href="../index.html">Han Wang<span aria-hidden="true">.</span></a>
             <nav class="site-nav" aria-label="Main navigation">
                 <a href="../index.html">Home</a>
                 <a href="../index.html#projects">Projects</a>
@@ -20,16 +21,19 @@
         </div>
     </header>
 
-    <main class="shell" id="main">
+    <main id="main">
         <article>
-            <header class="article-header">
-                <p class="eyebrow">Project · Layr</p>
-                <h1>Layr’s MDS agent shows its work</h1>
-                <p class="lede">I helped build and evaluate an agent that reads the resident chart, proposes answers for skilled nursing assessments, and shows the records behind each recommendation.</p>
-                <p class="article-meta">Han Wang · Chief AI Scientist at Layr</p>
+            <header class="article-header field-surface">
+                <canvas class="dot-field" aria-hidden="true"></canvas>
+                <div class="shell article-intro">
+                    <p class="eyebrow">Layr</p>
+                    <h1>Layr’s MDS agent shows its work</h1>
+                    <p class="lede">I helped build and evaluate an agent that reads the resident chart, proposes answers for skilled nursing assessments, and shows the records behind each recommendation.</p>
+                    <p class="article-meta">Han Wang · Chief AI Scientist at Layr</p>
+                </div>
             </header>
 
-            <div class="article-body">
+            <div class="shell article-body">
                 <section aria-labelledby="assessment">
                     <h2 id="assessment">Start with the assessment question</h2>
                     <p>The Minimum Data Set (MDS) is a standardized assessment of nursing home residents. Answering an item can mean piecing together a progress note, a diagnosis, and an administration record. The assessment reference date anchors the observation period, and each item has its own coding criteria. <a href="https://www.cms.gov/medicare/quality/nursing-home-improvement/resident-assessment-instrument-manual">CMS MDS 3.0 manual</a></p>

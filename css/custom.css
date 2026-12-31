@@ -15,7 +15,7 @@ Text Domain: blackandwhite
 /**
  * Table of Contents
  *
- * 1.0 - Google Font
+ * 1.0 - Shared Fonts
  * 2.0 - General Elements
  * 3.0 - Site Header
  *   3.1 - Logo
@@ -33,13 +33,12 @@ Text Domain: blackandwhite
  */
 
 /**
- * 1.0 - Google Font
+ * 1.0 - Shared Fonts
  */
 
 
 
-@import url(http://fonts.googleapis.com/css?family=Lato:300,400);
-@import url(http://fonts.googleapis.com/css?family=Ubuntu:300,400);
+@import url("plex.css");
 
 /**
  * 2.0 - General Elements
@@ -75,11 +74,11 @@ a:hover, a:focus {
 
 body {
 	color: #444;
-	font-family: 'Lato', sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 p {
-	font-family: 'Ubuntu', sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 	word-spacing: 1px;
 	letter-spacing: 0.01em;
 	font-size: 16px;
@@ -146,7 +145,7 @@ figure {
 
 .logo h1 {
 	margin: 0;
-	font-family: 'Lato', sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 	font-weight: 300;
 }
 
@@ -163,7 +162,7 @@ figure {
 	color: #000000 !important;
 	padding: 0 0 5px 0 !important;
 	margin-right: 30px;
-	font-family: 'Lato', sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 	font-weight: 300;
 	font-size: 24px;
 }
@@ -277,7 +276,7 @@ figure {
 
 .read-more {
 	margin-top: 0px; /* Reduced from 20px to 10px */
-	font-family: 'Ubuntu', sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 	font-weight: 400;
 	word-spacing: 1px;
 	letter-spacing: 0.01em;
@@ -872,14 +871,14 @@ figure {
 
 /* Portfolio styling for the existing research posts. */
 body#single {
-    --research-bg: #faf9f6;
-    --research-paper: #fffdf9;
-    --research-ink: #16303a;
+    --research-bg: #fafaf8;
+    --research-paper: #fff;
+    --research-ink: #102028;
     --research-teal: #0f5f5b;
     --research-muted: #596b70;
-    --research-line: rgba(20, 49, 60, .13);
+    --research-line: rgba(16, 32, 40, .13);
     --research-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-    --research-sans: "Avenir Next", "Gill Sans", system-ui, sans-serif;
+    --research-sans: "IBM Plex Sans", system-ui, sans-serif;
     background: var(--research-bg);
     color: var(--research-ink);
     font-family: var(--research-sans);
@@ -977,8 +976,8 @@ body#single {
 
 .portfolio-footer {
     padding: 40px 0 32px;
-    background: #163b3a;
-    color: #d2e4df;
+    background: var(--research-ink);
+    color: #c7cdd0;
 }
 
 .portfolio-footer-inner {
