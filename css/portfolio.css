@@ -104,6 +104,15 @@ p { margin: 0 0 1.2rem; }
     object-position: 50% 27%;
     border-radius: 50% 50% 1.5rem 1.5rem / 40% 40% 1.5rem 1.5rem;
 }
+.yumi-link {
+    display: grid;
+    place-items: center;
+    width: fit-content;
+    min-width: 44px;
+    min-height: 44px;
+    transition: transform 160ms ease;
+}
+.yumi-link:hover { transform: translateY(-2px); }
 .portrait-accent {
     position: absolute;
     bottom: 6%;
@@ -114,6 +123,7 @@ p { margin: 0 0 1.2rem; }
     background: var(--paper);
     box-shadow: 0 6px 26px rgb(15 95 91 / 9%);
 }
+.portrait-accent:focus-visible { border-radius: 50%; }
 .portrait-accent img { position: absolute; inset: 0; width: 55%; height: 74%; margin: auto; object-fit: contain; }
 .section { padding-block: 5rem; }
 .section-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: end; margin-bottom: 3rem; }
@@ -149,6 +159,7 @@ p { margin: 0 0 1.2rem; }
     font: 600 1.15rem/1.3 var(--sans);
     letter-spacing: -.025em;
 }
+.example-title .yumi-link { margin: -2px -7px; }
 .chart-example { padding: 1.6rem; }
 .chart-example p { font-size: 1rem; color: var(--muted); }
 .chart-example h4 { font-size: 1.25rem; font-weight: 600; line-height: 1.35; margin: 0 0 .75rem; }
@@ -279,5 +290,6 @@ p { margin: 0 0 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .yumi-link:hover { transform: none; }
     *, *::before, *::after { transition: none !important; }
 }
